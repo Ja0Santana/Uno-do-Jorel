@@ -34,13 +34,6 @@ Para rodar a aplicacao compilada a partir do terminal de dentro da pasta `out/ar
 java --module-path "/caminho/para/javafx-sdk-21/lib" --add-modules javafx.controls,javafx.fxml,javafx.graphics,javafx.swing,javafx.media,javafx.web -jar UnoDoJorel.jar
 ```
 
-### Execucao via Executavel Nativo
-O executavel nativo para Windows se encontra empacotado sob a pasta de distribuicao. Nao ha necessidade de instalar o Java ou dependencias adicionais.
-Basta acessar o diretorio `out/artifacts/UnoDoJorel_jar/UnoDoJorel/` e executar o arquivo:
-```
-UnoDoJorel.exe
-```
-
 ## Versionamento e Distribuicao
 
 O build e empacotamento nativo do Windows foi gerado utilizando o utilitario `jpackage`, integrando o runtime JavaFX modular de forma nativa na JVM embarcada na pasta de distribuicao.
